@@ -99,4 +99,13 @@ interface ILSPManagerService {
     void setInjectionHardening(boolean enable) = 53;
 
     boolean isInjectionHardeningEnabled() = 54;
+
+    boolean isEnableCli() = 64;
+
+    void setEnableCli(boolean enable) = 65;
+
+    int getSessionTimeout() = 66;
+
+    void setSessionTimeout(int iTimeout) = 67;
+
 }
