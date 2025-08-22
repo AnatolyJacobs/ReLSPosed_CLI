@@ -1,6 +1,5 @@
 apache/build
 apache/local/generated
-apache/build
 .project
 .settings
 .cache
